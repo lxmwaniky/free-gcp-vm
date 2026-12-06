@@ -12,8 +12,8 @@ resource "google_compute_instance" "this" {
   }
 
   network_interface {
-    network = "default"
-    access_config {}
+    network    = var.network
+    subnetwork = var.subnetwork
   }
 
   metadata = {

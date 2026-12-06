@@ -42,3 +42,12 @@ variable "network_tags" {
   type        = list(string)
   default     = []
 }
+variable "network" {
+  description = "VPC network self-link"
+  type        = string
+}
+
+variable "subnetwork" {
+  description = "Subnet self-link"
+  type        = string
+}
