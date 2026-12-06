@@ -42,6 +42,7 @@ variable "network_tags" {
   type        = list(string)
   default     = []
 }
+
 variable "network" {
   description = "VPC network self-link"
   type        = string
@@ -50,4 +51,16 @@ variable "network" {
 variable "subnetwork" {
   description = "Subnet self-link"
   type        = string
+}
+
+variable "assign_external_ip" {
+  description = "Whether to attach an ephemeral external IPv4 address (Standard tier)"
+  type        = bool
+  default     = false
+}
+
+variable "startup_script" {
+  description = "Optional startup script to run on boot"
+  type        = string
+  default     = null
 }
